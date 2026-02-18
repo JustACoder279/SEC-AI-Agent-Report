@@ -1,0 +1,17 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Vector database
+chroma_db/
+
+# Local SEC data
+data/
+
+# OS files
+.DS_Store
+Thumbs.db
