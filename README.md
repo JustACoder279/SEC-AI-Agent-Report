@@ -2,7 +2,7 @@
 
 An open-source AI system that generates structured equity research reports grounded in official SEC filings (10-K and 10-Q). The application uses retrieval-augmented generation (RAG) to ensure outputs are based strictly on primary source documents.
 
-All processing is done locally using a small language model via Ollama. No paid APIs are required.
+All processing is done locally using a small language model via Ollama phi3 mini
 
 ---
 
